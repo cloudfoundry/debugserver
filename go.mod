@@ -3,9 +3,9 @@ module code.cloudfoundry.org/debugserver
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.98.0
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	code.cloudfoundry.org/lager/v3 v3.99.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 )
 
